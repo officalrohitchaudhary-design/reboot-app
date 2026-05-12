@@ -1,0 +1,109 @@
+{
+  "continue": "Continue",
+  "lang_switch": "हिंदी",
+  "language_screen": {
+    "heading": "Choose your language",
+    "sub": "अपनी भाषा चुनें",
+    "hint": "You can change this later"
+  },
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit",
+    "program_progress": "Program progress",
+    "day_label": "Day {{n}}",
+    "days_to_go": "{{n}} days to go",
+    "preferences": "PREFERENCES",
+    "language": "Language",
+    "theme": "Theme",
+    "theme_light": "Light",
+    "theme_dark": "Dark",
+    "notifications": "Notifications",
+    "notifs_on": "{{n}} reminders on",
+    "notifs_off": "Off",
+    "privacy": "Privacy & app lock",
+    "privacy_sub": "Face ID enabled",
+    "support": "SUPPORT",
+    "talk_support": "Talk to support",
+    "talk_support_sub": "We reply in < 4h",
+    "faqs": "FAQs & guides",
+    "faqs_sub": "24 articles",
+    "logout": "Log out",
+    "logout_confirm": "You will be signed out of your account."
+  },
+  "login": {
+    "tagline": "Streaks · Coach · Recovery",
+    "heading": "Start your recovery\njourney today",
+    "sub": "Join thousands of men building better habits with a real personal coach",
+    "google_btn": "Continue with Google",
+    "terms": "By continuing you agree to our ",
+    "terms_link": "Terms & Privacy Policy"
+  },
+  "questions": {
+    "q1": {
+      "category": "ABOUT YOU",
+      "question": "What's your gender?",
+      "privacy": "Your answers are private — only your coach will see this.",
+      "options": [
+        { "label": "Male",              "sub": "Man / Boy" },
+        { "label": "Female",            "sub": "Woman / Girl" },
+        { "label": "Other",             "sub": "Non-binary / prefer to self-describe" },
+        { "label": "Prefer not to say", "sub": "" }
+      ]
+    },
+    "q2": {
+      "category": "ABOUT YOU",
+      "question": "How old are you?",
+      "privacy": "Helps your coach personalise your recovery plan.",
+      "options": [
+        { "label": "17 – 19", "sub": "Teen years" },
+        { "label": "20 – 24", "sub": "Early twenties" },
+        { "label": "25 – 30", "sub": "Late twenties" },
+        { "label": "31 or above", "sub": "Thirties & beyond" }
+      ]
+    },
+    "q3": {
+      "category": "HABIT PATTERN",
+      "question": "How often do you currently feel the urge?",
+      "privacy": "Answer honestly — only you and your coach will see this.",
+      "options": [
+        { "label": "Several times a day", "sub": "Daily, multiple times" },
+        { "label": "Once a day",          "sub": "Daily, occasional" },
+        { "label": "A few times a week",  "sub": "Weekly habit" },
+        { "label": "Less than once a week","sub": "Occasional" }
+      ]
+    },
+    "q4": {
+      "category": "YOUR HISTORY",
+      "question": "How long have you been struggling with this?",
+      "privacy": "This helps your coach understand your pattern better.",
+      "options": [
+        { "label": "Less than 6 months", "sub": "Just started noticing" },
+        { "label": "6 months – 1 year",  "sub": "Building awareness" },
+        { "label": "1 – 3 years",         "sub": "Long-term pattern" },
+        { "label": "More than 3 years",   "sub": "Deep-rooted habit" }
+      ]
+    },
+    "q5": {
+      "category": "YOUR TRIGGERS",
+      "question": "What triggers you the most?",
+      "privacy": "Identifying triggers is the first step to breaking them.",
+      "options": [
+        { "label": "Late night / Alone time", "sub": "When it's quiet & no one's around" },
+        { "label": "Stress & anxiety",        "sub": "As a way to escape pressure" },
+        { "label": "Boredom",                  "sub": "When there's nothing to do" },
+        { "label": "Social media / screens",   "sub": "Scrolling leads to it" }
+      ]
+    },
+    "q6": {
+      "category": "YOUR GOAL",
+      "question": "What's your main reason to quit?",
+      "privacy": "Your coach will build your plan around your motivation.",
+      "options": [
+        { "label": "Better focus & health",    "sub": "Mental clarity, energy, confidence" },
+        { "label": "Stronger relationships",   "sub": "Family, partner, social life" },
+        { "label": "Personal or religious values", "sub": "Moral or spiritual commitment" },
+        { "label": "Self-control & discipline","sub": "Becoming a better version of myself" }
+      ]
+    }
+  }
+}
