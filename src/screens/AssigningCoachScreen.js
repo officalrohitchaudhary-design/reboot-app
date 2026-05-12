@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { View, Text, StyleSheet, Animated, Dimensions, StatusBar } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { PRIMARY_LIGHT, COLORS } from '../constants/theme';
 import { useTheme } from '../context/ThemeContext';
 
